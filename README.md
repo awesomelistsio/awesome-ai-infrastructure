@@ -52,6 +52,7 @@
 - [Airflow](https://airflow.apache.org/) - A platform for orchestrating complex workflows, commonly used in machine learning pipelines.
 - [Metaflow](https://metaflow.org/) - A human-centric framework for building and managing real-life data science projects, developed by Netflix.
 - [Agent Barn](https://agentbarn.dev) - Open-source control plane for AI agents on your own Kubernetes cluster, with per-agent costs, access controls and audit logs.
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) - Apache-2.0 MCP server and collaboration hub connecting Claude Code, Codex, Gemini CLI, and Cursor via shared channels, DMs, and peer code reviews.
 
 ## Data Management
 
