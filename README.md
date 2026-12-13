@@ -52,6 +52,7 @@
 - [Airflow](https://airflow.apache.org/) - A platform for orchestrating complex workflows, commonly used in machine learning pipelines.
 - [Metaflow](https://metaflow.org/) - A human-centric framework for building and managing real-life data science projects, developed by Netflix.
 - [Agent Barn](https://agentbarn.dev) - Open-source control plane for AI agents on your own Kubernetes cluster, with per-agent costs, access controls and audit logs.
+- [Agent CI MCP Server](https://github.com/rxlee123/agent-ci-mcp-server) - An MCP server that gates AI agent deployments in CI: eval regression diffs, token-cost and retry audits, RAG retrieval scoring and MCP manifest linting, with no runtime dependencies.
 
 ## Data Management
 
