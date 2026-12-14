@@ -68,6 +68,7 @@
 - [Intel OpenVINO](https://docs.openvino.ai/latest/index.html) - A toolkit for optimizing and deploying AI inference on Intel hardware.
 - [OctoML](https://octoml.ai/) - An AI model optimization platform for efficient deployment on edge and cloud.
 - [Quantization Aware Training (QAT)](https://www.tensorflow.org/model_optimization) - Tools for optimizing model performance through quantization.
+- [Weights-As-Compute](https://github.com/adetion/Weights-As-Compute) - An open research testbed for MoE expert paging and JEDEC-calibrated DRAM/PIM simulation, with documented model-level and simulation-level results and no hardware measurements.
 
 ## Infrastructure as Code
 
