@@ -52,6 +52,7 @@
 - [Airflow](https://airflow.apache.org/) - A platform for orchestrating complex workflows, commonly used in machine learning pipelines.
 - [Metaflow](https://metaflow.org/) - A human-centric framework for building and managing real-life data science projects, developed by Netflix.
 - [Agent Barn](https://agentbarn.dev) - Open-source control plane for AI agents on your own Kubernetes cluster, with per-agent costs, access controls and audit logs.
+- [traceroot](https://github.com/traceroot-ai/traceroot) - Open-source platform for teams running AI agents in production, with run tracing, LLM-judge detectors, grouped failure signals and offline evals.
 
 ## Data Management
 
