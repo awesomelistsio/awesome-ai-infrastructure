@@ -94,6 +94,7 @@
 - [AWS SageMaker Workshops](https://sagemaker-examples.readthedocs.io/en/latest/) - Example projects and tutorials for using AWS SageMaker.
 - [Kubeflow Documentation](https://www.kubeflow.org/docs/) - Official documentation and guides for using Kubeflow.
 - [PyTorch Distributed Training Guide](https://pytorch.org/tutorials/intermediate/ddp_tutorial.html) - A tutorial on distributed training with PyTorch.
+- [vLLM Flags, Measured](https://www.systemdesign.academy/vllm/flags) - A free reference to nine commonly used vLLM 0.33.0 serving flags, each with its default and the numbers vLLM printed when the flag was changed on a rented NVIDIA GPU.
 
 ## Books
 
